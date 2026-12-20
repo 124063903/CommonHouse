@@ -1,0 +1,29 @@
+# 虚拟环境
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 用户私有数据（绝对不能上传）
+data/*.db
+data/config.json
+memory/*
+personas/*
+secretariat/*
+outputs/*
+exports/*
+*.hocpkg
+
+# 密钥配置
+.env
+
+# 日志、临时文件
+*.log
+*.tmp
+*.bak
+cache/
+
+# 桌面导出备份
+HouseOfCommon_*.db
+HouseOfCommon_*.hocpkg

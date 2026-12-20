@@ -1,0 +1,51 @@
+{
+  "default_backend": "deepseek",
+  "backends": {
+    "deepseek": {
+      "label": "DeepSeek 官方 API",
+      "type": "openai",
+      "base_url": "https://api.deepseek.com",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "api_key": "",
+      "model": "deepseek-chat",
+      "temperature": 0.85,
+      "max_tokens": 900,
+      "timeout": 120,
+      "thinking": false
+    },
+    "ollama": {
+      "label": "本地 Ollama",
+      "type": "ollama",
+      "base_url": "http://127.0.0.1:11434",
+      "api_key_env": "",
+      "api_key": "",
+      "model": "qwen2.5:7b-instruct",
+      "temperature": 0.85,
+      "max_tokens": 900,
+      "timeout": 300,
+      "thinking": false
+    }
+  },
+  "embedding": {
+    "backend": "local",
+    "model": "nomic-embed-text",
+    "dim": 768,
+    "base_url": "http://127.0.0.1:11434",
+    "api_key_env": "OPENAI_API_KEY",
+    "timeout": 60
+  },
+  "knowledge": {
+    "chunk_size": 400,
+    "chunk_overlap": 80,
+    "top_k": 4,
+    "min_score": 0.12
+  },
+  "council": {
+    "rounds": 2,
+    "speech_max_chars": 600,
+    "context_speeches": 6
+  },
+  "ui": {
+    "stream_refresh_per_second": 12
+  }
+}
